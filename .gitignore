@@ -1,0 +1,4 @@
+fast_api_env/
+__pyache__/
+.DS_Store
+*.pyc
